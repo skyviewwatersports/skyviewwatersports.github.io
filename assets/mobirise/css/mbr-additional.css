@@ -40,7 +40,7 @@ body {
   font-size: 2.5rem;
 }
 .display-7 {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Google Sans Flex', sans-serif;
   font-size: 1.4rem;
   line-height: 1.5;
 }
@@ -5613,25 +5613,145 @@ a {
 .cid-vtzlCH8vyu .wave {
   fill: #ffffff;
 }
-.cid-voR0hWGzZ1 {
-  padding-top: 2rem;
+.cid-vDMgs0XUHT {
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+  background-color: #ffffff;
+}
+.cid-vDMgs0XUHT .mbr-fallback-image.disabled {
+  display: none;
+}
+.cid-vDMgs0XUHT .mbr-fallback-image {
+  display: block;
+  background-size: cover;
+  background-position: center center;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+}
+.cid-vDMgs0XUHT .mbr-section-title {
+  color: #f47e52;
+}
+.cid-vDMgs0XUHT .mbr-section-subtitle {
+  color: #000000;
+}
+.cid-vDMK8RHfHP {
+  padding-top: 1rem;
+  padding-bottom: 0rem;
+  background-color: #ffffff;
+}
+.cid-vDMK8RHfHP .mbr-fallback-image.disabled {
+  display: none;
+}
+.cid-vDMK8RHfHP .mbr-fallback-image {
+  display: block;
+  background-size: cover;
+  background-position: center center;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+}
+.cid-vDMK8RHfHP .mbr-section-title {
+  color: #3596d5;
+}
+.cid-vDMK8RHfHP .mbr-section-subtitle {
+  color: #000000;
+}
+.cid-vv1HSFlKKe {
+  padding-top: 1rem;
   padding-bottom: 1rem;
   background-color: #ffffff;
 }
-.cid-voR0hWGzZ1 .mbr-text {
-  text-align: center;
+.cid-vv1HSFlKKe .counter-container ul {
+  margin: 0;
+  list-style: none;
+  padding-left: 2.5rem;
+}
+.cid-vv1HSFlKKe .counter-container ul li {
+  margin-bottom: 1rem;
+  position: relative;
+}
+.cid-vv1HSFlKKe .counter-container ul li:before {
+  position: absolute;
+  left: -1.6rem;
+  content: "\2022";
+  color: #f47e52;
+  font-weight: bold;
+  font-size: 2rem;
+  width: 1.6rem;
+  line-height: 1.2;
+}
+.cid-vv1HSFlKKe .mbr-section-title {
+  color: #232323;
+}
+.cid-vv1HSFlKKe .mbr-text {
   color: #000000;
 }
-.cid-voR0hWGzZ1 .mbr-section-subtitle {
-  text-align: center;
+.cid-vqS68p5K0N {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  background-color: #ffffff;
 }
-.cid-voR0hWGzZ1 .mbr-section-title {
-  text-align: center;
-  color: #ff9966;
+.cid-vqS68p5K0N .counter-container ul {
+  margin: 0;
+  list-style: none;
+  padding-left: 2.5rem;
+}
+.cid-vqS68p5K0N .counter-container ul li {
+  margin-bottom: 1rem;
+  position: relative;
+}
+.cid-vqS68p5K0N .counter-container ul li:before {
+  position: absolute;
+  left: -1.6rem;
+  content: "\2022";
+  color: #f47e52;
+  font-weight: bold;
+  font-size: 2rem;
+  width: 1.6rem;
+  line-height: 1.2;
+}
+.cid-vqS68p5K0N .mbr-text {
+  color: #000000;
+}
+.cid-vqS68p5K0N .mbr-section-title {
+  color: #22a5e5;
+}
+.cid-vuBDAEGaez {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  background-color: #ffffff;
+}
+.cid-vuBDAEGaez .counter-container ul {
+  margin: 0;
+  list-style: none;
+  padding-left: 2.5rem;
+}
+.cid-vuBDAEGaez .counter-container ul li {
+  margin-bottom: 1rem;
+  position: relative;
+}
+.cid-vuBDAEGaez .counter-container ul li:before {
+  position: absolute;
+  left: -1.6rem;
+  content: "\2022";
+  color: #f47e52;
+  font-weight: bold;
+  font-size: 2rem;
+  width: 1.6rem;
+  line-height: 1.2;
+}
+.cid-vuBDAEGaez .mbr-section-title {
+  color: #22a5e5;
+}
+.cid-vuBDAEGaez .mbr-text {
+  color: #000000;
 }
 .cid-vq1OK6qVzC {
   padding-top: 0rem;
-  padding-bottom: 3rem;
+  padding-bottom: 1rem;
   background-color: #ffffff;
 }
 .cid-vq1OK6qVzC .mbr-fallback-image.disabled {
@@ -5686,125 +5806,6 @@ a {
 .cid-vq1OK6qVzC .social-list {
   color: #000000;
 }
-.cid-vtzlaGAw0s {
-  padding-top: 9rem;
-  padding-bottom: 9rem;
-  background-image: url("../../../assets/images/skyview-watersports-parasailing-experience.jpg");
-}
-.cid-vtzlaGAw0s .mbr-fallback-image.disabled {
-  display: none;
-}
-.cid-vtzlaGAw0s .mbr-fallback-image {
-  display: block;
-  background-size: cover;
-  background-position: center center;
-  width: 100%;
-  height: 100%;
-  position: absolute;
-  top: 0;
-}
-.cid-vtzlaGAw0s .mbr-text,
-.cid-vtzlaGAw0s .mbr-section-btn {
-  color: #232323;
-}
-.cid-vtzlaGAw0s .card-title,
-.cid-vtzlaGAw0s .card-box {
-  color: #ffffff;
-}
-.cid-vtzlaGAw0s .mbr-text,
-.cid-vtzlaGAw0s .link-wrap {
-  color: #ffffff;
-}
-.cid-vv1HSFlKKe {
-  padding-top: 3rem;
-  padding-bottom: 1rem;
-  background-color: #ffffff;
-}
-.cid-vv1HSFlKKe .counter-container ul {
-  margin: 0;
-  list-style: none;
-  padding-left: 2.5rem;
-}
-.cid-vv1HSFlKKe .counter-container ul li {
-  margin-bottom: 1rem;
-  position: relative;
-}
-.cid-vv1HSFlKKe .counter-container ul li:before {
-  position: absolute;
-  left: -1.6rem;
-  content: "\2022";
-  color: #22a5e5;
-  font-weight: bold;
-  font-size: 2rem;
-  width: 1.6rem;
-  line-height: 1.2;
-}
-.cid-vv1HSFlKKe .mbr-section-title {
-  color: #22a5e5;
-}
-.cid-vv1HSFlKKe .mbr-text {
-  color: #000000;
-}
-.cid-vqS68p5K0N {
-  padding-top: 1rem;
-  padding-bottom: 1rem;
-  background-color: #ffffff;
-}
-.cid-vqS68p5K0N .counter-container ul {
-  margin: 0;
-  list-style: none;
-  padding-left: 2.5rem;
-}
-.cid-vqS68p5K0N .counter-container ul li {
-  margin-bottom: 1rem;
-  position: relative;
-}
-.cid-vqS68p5K0N .counter-container ul li:before {
-  position: absolute;
-  left: -1.6rem;
-  content: "\2022";
-  color: #22a5e5;
-  font-weight: bold;
-  font-size: 2rem;
-  width: 1.6rem;
-  line-height: 1.2;
-}
-.cid-vqS68p5K0N .mbr-text {
-  color: #000000;
-}
-.cid-vqS68p5K0N .mbr-section-title {
-  color: #22a5e5;
-}
-.cid-vuBDAEGaez {
-  padding-top: 1rem;
-  padding-bottom: 1rem;
-  background-color: #ffffff;
-}
-.cid-vuBDAEGaez .counter-container ul {
-  margin: 0;
-  list-style: none;
-  padding-left: 2.5rem;
-}
-.cid-vuBDAEGaez .counter-container ul li {
-  margin-bottom: 1rem;
-  position: relative;
-}
-.cid-vuBDAEGaez .counter-container ul li:before {
-  position: absolute;
-  left: -1.6rem;
-  content: "\2022";
-  color: #22a5e5;
-  font-weight: bold;
-  font-size: 2rem;
-  width: 1.6rem;
-  line-height: 1.2;
-}
-.cid-vuBDAEGaez .mbr-section-title {
-  color: #22a5e5;
-}
-.cid-vuBDAEGaez .mbr-text {
-  color: #000000;
-}
 .cid-vtzlYduVII {
   padding-top: 1rem;
   padding-bottom: 2rem;
@@ -5841,19 +5842,70 @@ a {
   padding: 1rem 0;
 }
 .cid-vtzlYduVII .panel-title-edit {
-  color: #232323;
+  color: #22a5e5;
 }
 .cid-vtzlYduVII .card .card-header {
   background-color: transparent;
   margin-bottom: 0;
 }
 .cid-vtzlYduVII .mbr-section-title {
-  color: #ff9966;
+  color: #22a5e5;
 }
 .cid-vtzlYduVII .mbr-section-subtitle {
   color: #000000;
 }
 .cid-vtzlYduVII .panel-text {
+  color: #000000;
+}
+.cid-vDKFI8dYvQ {
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+  background-color: #ffffff;
+}
+.cid-vDKFI8dYvQ .mbr-fallback-image.disabled {
+  display: none;
+}
+.cid-vDKFI8dYvQ .mbr-fallback-image {
+  display: block;
+  background-size: cover;
+  background-position: center center;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+}
+.cid-vDKFI8dYvQ .mbr-iconfont {
+  font-size: 1.4rem !important;
+  font-family: 'Moririse2' !important;
+  color: #f47e52;
+  margin-left: 1rem;
+}
+.cid-vDKFI8dYvQ .panel-group {
+  border: none;
+}
+.cid-vDKFI8dYvQ .panel-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.cid-vDKFI8dYvQ .panel-body,
+.cid-vDKFI8dYvQ .card-header {
+  padding: 1rem 0;
+}
+.cid-vDKFI8dYvQ .panel-title-edit {
+  color: #22a5e5;
+}
+.cid-vDKFI8dYvQ .card .card-header {
+  background-color: transparent;
+  margin-bottom: 0;
+}
+.cid-vDKFI8dYvQ .mbr-section-title {
+  color: #22a5e5;
+}
+.cid-vDKFI8dYvQ .mbr-section-subtitle {
+  color: #000000;
+}
+.cid-vDKFI8dYvQ .panel-text {
   color: #000000;
 }
 .cid-vqS7IzadEu {
